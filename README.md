@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/ezriva-banner.svg">
+    <img src="./assets/readme/ezriva-banner-animated.svg" width="100%" alt="ezriva — Accessibility-first · human-approved next steps">
+  </picture>
+</p>
+
 # Ezriva
 
 **Clear help. Safe next steps.**
